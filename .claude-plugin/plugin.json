@@ -1,0 +1,19 @@
+{
+  "name": "folio-recipes",
+  "displayName": "Folio Recipes",
+  "version": "1.0.0",
+  "description": "Save recipes from any site or video, adapt them to your household, plan meals and fill your grocery list in Folio.",
+  "author": {
+    "name": "Ten Ten Software LLC",
+    "email": "support@folio.recipes",
+    "url": "https://folio.recipes"
+  },
+  "homepage": "https://folio.recipes/mcp/",
+  "license": "MIT",
+  "keywords": ["recipes", "cooking", "meal-planning", "grocery-list", "food"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://folio.recipes/mcp/",
+  "supportUrl": "https://folio.recipes/support/",
+  "privacyPolicyUrl": "https://folio.recipes/privacy/",
+  "termsOfServiceUrl": "https://folio.recipes/terms/"
+}
